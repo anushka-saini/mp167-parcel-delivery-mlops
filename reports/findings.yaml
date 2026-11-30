@@ -41,7 +41,7 @@ tracking:
   experiment_name: mp167-delivery-days
   best_run_id: 9626fab36ec249c5a3baf4da5f5424f0
   registered_model_name: mp167
-  champion_version: 1
+  champion_version: 2
 
 monitoring:
   psi:
@@ -59,6 +59,6 @@ monitoring:
     'Rural': 3.363850
   worst_served_group: Rural
   
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+  mae_v1_on_check: 1.5211313084427718    # v1 on the last 30% of later.csv (by date)
+  mae_v2_on_check: 1.1127233844546218    # v2 on the same rows
+  decision: promote           # promote or keep
